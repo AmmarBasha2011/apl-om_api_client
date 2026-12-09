@@ -1,20 +1,20 @@
 {
-  "name": "om_api_client",
-  "package": "om-api-client",
-  "version": "1.0.0",
-  "title": "مكتبة om_api_client — مكتبة om_api_client للغة APL للغة APL",
-  "description": "مكتبة om_api_client للغة APL. كلمات عربية للغة APL تلف حزمة om_api_client.",
-  "entry": "om_api_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "om-api-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "om_api_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-om_api_client"
+ "name": "om_api_client",
+ "package": "om-api-client",
+ "version": "1.0.0",
+ "title": "مكتبة om_api_client للغة APL",
+ "description": "مكتبة om_api_client للغة APL. كلمات عربية للغة APL تلف حزمة om_api_client.",
+ "entry": "om_api_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "om-api-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "om_api_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-om_api_client"
 }
